@@ -1,0 +1,6 @@
+{
+  "name": "Elite Rehab Centre",
+  "description": "Empowering abilities and enriching lives. Book and manage personalized speech, occupational, and behavioural therapy sessions for children at Elite Rehab Centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
